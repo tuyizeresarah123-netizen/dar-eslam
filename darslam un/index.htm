@@ -1,0 +1,1947 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home|darslam</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <style>
+    .main_nav {
+      display: flex;
+      justify-content: space-between;
+      background-color: whitesmoke;
+      /* height: 9vh; */
+      padding: 5px;
+
+    }
+
+    .nav1 a {
+      text-decoration: none;
+      padding: 1px 10px;
+      border-right: 1px solid blue;
+    }
+
+    .nav1 #bnone {
+      border: none;
+    }
+
+    .nav1 {
+      padding: 10px;
+      padding-left: 8vh;
+    }
+
+    .nav2 a {
+      text-decoration: none;
+      padding: 1px 10px;
+      border-right: 1px solid;
+    }
+
+    .nav2 {
+      padding-top: 2vh;
+      padding-right: 8vh;
+    }
+
+    * {
+      margin: 0;
+    }
+
+    .photo img {
+      height: 10vh;
+      padding-left: 20vh;
+      padding-top: 4vh;
+    }
+
+    .photo {
+      display: flex;
+      justify-content: space-between;
+      background-image: url("1.jpg");
+      background-repeat: no repeat;
+      background-size: cover;
+      background-position: inherit;
+      height: 25vh;
+
+    }
+
+    .heads {
+      padding-left: 1vh;
+      padding-top: 6vh;
+
+    }
+
+    .nav3 {
+      background-color: rgb(8, 114, 235);
+      height: 9vh;
+      align-content: center;
+      padding-left: 38vh;
+    }
+
+    .nav3 a {
+      color: white;
+      text-decoration: none;
+      padding: 2vh;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    }
+
+    .dropdown1 {
+      background-color: rgb(10, 111, 243);
+      height: 18vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 48vh;
+      position: absolute;
+      z-index: 999;
+      margin-top: -1vh;
+      border-top: 2px solid yellow;
+      display: none;
+    }
+
+    .dropdown1 a {
+      color: black;
+      text-decoration: none;
+      padding-left: 3vh;
+      color: white;
+    }
+
+    .dropdown1 a:hover {
+      color: skyblue;
+    }
+
+    .dropdown2 {
+      background-color: rgb(10, 111, 243);
+      height: 55vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 70vh;
+      position: absolute;
+      margin-top: -2vh;
+      z-index: 9999;
+      border-top: 2px solid yellow;
+      display: none;
+
+
+    }
+
+    .dropdown2 a {
+      text-decoration: none;
+      color: black;
+      padding-left: 3vh;
+      color: white;
+
+    }
+
+    .dropdown2 a:hover {
+      color: skyblue;
+    }
+
+    .main_d {
+      display: flex;
+    }
+
+    .hero {
+      height: 80vh;
+      width: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      transform: translateX(-100%);
+      animation: move 12s infinite;
+    }
+
+    .hero img:nth-child(1) {
+      animation-delay: 0s;
+    }
+
+    .hero img:nth-child(2) {
+      animation-delay: 6s;
+    }
+
+    .hero img:nth-child(3) {
+      animation-delay: 12s;
+    }
+
+    @keyframes move {
+      0% {
+        transform: translateX(-100%);
+        opacity: 0;
+      }
+
+      50% {
+        transform: translateX(0%);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translateX(100%);
+        opacity: 0;
+      }
+
+
+
+    }
+
+    .dropdown3 {
+      background-color: rgb(10, 111, 243);
+      height: 58vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 90vh;
+      position: absolute;
+      margin-top: -2vh;
+      z-index: 9999;
+      border-top: 2px solid yellow;
+      display: none;
+
+    }
+
+    .dropdown3 a {
+      text-decoration: none;
+      color: black;
+      padding-left: 3vh;
+      color: white;
+
+    }
+
+    .dropdown3 a:hover {
+      color: skyblue;
+    }
+
+    .dropdown3_1 {
+      background-color: rgb(10, 111, 243);
+      height: 16vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: -2vh;
+      border-top: 2px solid yellow;
+      display: none;
+
+    }
+
+    .dropdown3_1 a {
+      color: white;
+      text-decoration: none;
+      padding-left: 3vh;
+    }
+
+    .dropdown3_2 {
+      background-color: rgb(10, 111, 243);
+      height: 16vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: 5vh;
+      border-top: 2px solid yellow;
+      display: none;
+    }
+
+    .dropdown3_2 a {
+      color: white;
+      text-decoration: none;
+      padding-left: 3vh;
+      margin-top: -3vh;
+    }
+
+    .dropdown3_3 {
+      background-color: rgb(10, 111, 243);
+      height: 15vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: 11vh;
+      border-top: 2px solid yellow;
+      display: none;
+    }
+
+    .dropdown3_3 a {
+      text-decoration: none;
+      color: white;
+      padding-left: 3vh;
+    }
+
+    .dropdown3_4 {
+      background-color: rgb(10, 111, 243);
+      height: 8vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: 17vh;
+      border-top: 2px solid yellow;
+      display: none;
+    }
+
+    .dropdown3_4 a {
+      color: white;
+      text-decoration: none;
+      padding-left: 3vh;
+    }
+
+    .dropdown3_5 {
+      background-color: rgb(10, 111, 243);
+      height: 17vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: 23vh;
+      border-top: 2px solid yellow;
+      display: none;
+
+    }
+
+    .dropdown3_5 a {
+      color: white;
+      text-decoration: none;
+      padding-left: 3vh;
+
+    }
+
+    .dropdown3_6 {
+      background-color: rgb(10, 111, 243);
+      height: 8vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: 29vh;
+      border-top: 2px solid yellow;
+      display: none;
+    }
+
+    .dropdown3_6 a {
+      color: white;
+      text-decoration: none;
+      padding-left: 3vh;
+
+    }
+
+    .dropdown3_7 {
+      background-color: rgb(10, 111, 243);
+      height: 16vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: 36vh;
+      border-top: 2px solid yellow;
+      display: none;
+      display: none;
+    }
+
+    .dropdown3_7 a {
+      text-decoration: none;
+      color: white;
+      padding-left: 3vh;
+    }
+
+    .dropdown3_8 {
+      background-color: rgb(10, 111, 243);
+      height: 8vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: 42vh;
+      border-top: 2px solid yellow;
+      display: none;
+    }
+
+    .dropdown3_8 a {
+      color: white;
+      text-decoration: none;
+      padding-left: 3vh;
+
+    }
+
+    .dropdown3_9 {
+      background-color: rgb(10, 111, 243);
+      height: 8vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 125vh;
+      position: absolute;
+      z-index: 9999;
+      margin-top: 48vh;
+      border-top: 2px solid yellow;
+      display: none;
+    }
+
+    .dropdown3_9 a {
+      color: white;
+      text-decoration: none;
+      padding-left: 3vh;
+
+    }
+
+    .dropdown4 {
+      background-color: rgb(10, 111, 243);
+      height: 24vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 115vh;
+      position: absolute;
+      z-index: 999;
+      margin-top: -1vh;
+      border-top: 2px solid yellow;
+
+      display: none;
+    }
+
+    .dropdown4 a {
+      text-decoration: none;
+      padding-left: 3vh;
+      color: white;
+    }
+
+    .dropdown5 {
+      background-color: rgb(10, 111, 243);
+      height: 29vh;
+      width: 35vh;
+      align-content: center;
+      margin-left: 147vh;
+      position: absolute;
+      z-index: 999;
+      margin-top: -1vh;
+      border-top: 2px solid yellow;
+      display: none;
+
+    }
+
+    .dropdown5 a {
+      text-decoration: none;
+      padding-left: 3vh;
+      color: white;
+    }
+
+    .dropdown6 {
+      background-color: rgb(10, 111, 243);
+      height: 7vh;
+      width: 30vh;
+      align-content: center;
+      margin-left: 178vh;
+      position: absolute;
+      z-index: 999;
+      margin-top: -1vh;
+      border-top: 2px solid yellow;
+      display: none;
+    }
+
+    .dropdown6 a {
+      color: white;
+      padding-left: 3vh;
+      text-decoration: none;
+    }
+
+    .admission {
+      background-color: rgb(238, 234, 234);
+      height: 30vh;
+      align-content: center;
+      padding-left: 12vh;
+    }
+
+    .white {
+      background-color: white;
+      width: 100%;
+      height: 200vh;
+
+    }
+
+    .pho img {
+      height: 90vh;
+      width: 100vh;
+      margin-left: 70vh;
+      margin-top: 23vh;
+      background-attachment: fixed;
+    }
+
+    .text {
+      background-color: white;
+      height: 65vh;
+      width: 70vh;
+      align-content: center;
+      padding-left: 2vh;
+      margin-left: 30vh;
+      margin-top: -90vh;
+      z-index: 9999;
+      position: relative;
+      top: 3vh;
+    }
+
+    .button {
+      margin-top: 5vh;
+      height: 5vh;
+      width: 20vh;
+      border-radius: 1vh;
+      border: none;
+      background-color: rgb(0, 162, 255);
+      color: white;
+    }
+
+    .button:hover {
+      background-color: white;
+      color: black;
+      border-color: rgb(25, 25, 241);
+      box-shadow: 0 10px 20px rgb(73, 73, 231);
+    }
+
+
+
+
+    .message a {
+      background-color: rgb(243, 238, 238);
+      height: 100px;
+      border-radius: 50%;
+      width: 100px;
+      margin-left: 90vh;
+      font-size: 8vh;
+      box-shadow: 0 10px 20px rgb(88, 87, 87);
+
+    }
+
+    .line {
+      border-bottom: 3px solid yellow;
+      width: 15vh;
+      margin-left: 88vh;
+
+    }
+
+    .line2 {
+      border-bottom: 3px solid yellow;
+      width: 10vh;
+      margin-left: 90vh;
+      margin-top: 1vh;
+    }
+
+    .find {
+      margin-left: 75vh;
+      font-size: 5vh;
+      color: rgba(13, 87, 247, 0.897);
+      position: absolute;
+      margin-top: 30vh;
+
+    }
+
+    .footer1 {
+      margin-top: 30vh;
+      margin-left: 5vh;
+      background-color: rgb(248, 245, 245);
+      margin-left: 0;
+      height: 40vh;
+      padding-left: 5vh;
+      background-image: linear-gradient(rgba(250, 248, 248, 0.1)), url('3.png');
+      background-repeat: no-repeat;
+      background-size: 40vh;
+      background-position: left;
+
+
+    }
+
+    .line1 {
+      border-bottom: 3px solid yellow;
+      width: 15vh;
+      margin-left: 88vh;
+    }
+
+    .line3 {
+      border-bottom: 3px solid yellow;
+      width: 10vh;
+      margin-left: 90vh;
+      margin-top: 1vh;
+    }
+
+    .hi h {
+      margin-left: 75vh;
+      font-size: 5vh;
+      color: rgba(13, 87, 247, 0.897);
+      position: absolute;
+      margin-top: 7vh;
+
+    }
+
+    .ann {
+      margin-top: 18vh;
+      text-align: center;
+      display: flex;
+      margin-top: 10vh;
+    }
+
+    .ann a {
+      padding: 10vh;
+      text-decoration: none;
+      color: black;
+    }
+
+    .ann a:hover {
+      color: rgb(45, 139, 255);
+    }
+
+    .b2 button {
+      margin-left: 90vh;
+      border-radius: 3vh;
+      border-color: rgb(7, 100, 223);
+      height: 5vh;
+
+    }
+
+    .b2 button:hover {
+      background-color: rgb(7, 100, 223);
+      color: white;
+      border: none;
+    }
+
+    .blue {
+      height: 120vh;
+      background-color: rgb(209, 233, 243);
+
+    }
+
+    .heads3 {
+      justify-content: space-between;
+      display: flex;
+      padding-top: 5vh;
+    }
+
+    .heads3 h4 {
+      padding-left: 55vh;
+      color: rgb(4, 105, 236);
+      font-size: 4vh;
+    }
+
+    .heads3 h5 {
+      padding-right: 68vh;
+      color: rgb(4, 105, 236);
+      font-size: 4vh;
+    }
+
+    .white1 {
+      background-color: white;
+      box-shadow: 0 10px 20px rgb(116, 108, 108);
+      width: 50vh;
+      height: auto;
+      margin-left: 43vh;
+      margin-top: 5vh;
+    }
+
+    .date {
+      display: flex;
+      padding-left: 5vh;
+      padding-top: 2vh;
+
+    }
+
+    .white2 {
+      background-color: white;
+      box-shadow: 0 10px 20px rgb(116, 108, 108);
+      width: 50vh;
+      height: auto;
+      margin-left: 43vh;
+      margin-top: 5vh;
+    }
+
+    .white3 {
+      background-color: white;
+      box-shadow: 0 10px 20px rgb(116, 108, 108);
+      width: 50vh;
+      height: auto;
+      margin-left: 43vh;
+      margin-top: 5vh;
+    }
+
+    .white4 {
+      background-color: white;
+      box-shadow: 0 10px 20px rgb(116, 108, 108);
+      width: 50vh;
+      height: auto;
+      margin-left: 43vh;
+      margin-top: 5vh;
+    }
+
+    .pt {
+
+      display: flex;
+      gap: 0;
+
+    }
+
+    .pt img {
+      width: 10vh;
+      margin: 0px;
+      flex: 1;
+      height: 9vh
+    }
+
+    .long1 {
+      background-color: white;
+      height: 80vh;
+      position: relative;
+      width: 42vh;
+      margin-left: 110vh;
+      margin-top: -94vh;
+
+    }
+
+    .pr {
+      position: absolute;
+      top: 13vh;
+      left: 1vh;
+      color: rgb(8, 96, 179);
+
+    }
+
+    .pr2 {
+      position: absolute;
+      top: 25vh;
+      left: 1vh;
+      color: rgb(163, 159, 159);
+    }
+
+    .pr3 {
+      position: absolute;
+      top: 32vh;
+      left: 1vh;
+      color: rgb(11, 10, 10);
+      font-size: 3vh;
+    }
+
+    .long2 {
+      background-color: white;
+      height: 80vh;
+      position: relative;
+      width: 42vh;
+      margin-left: 156vh;
+      margin-top: -80vh;
+    }
+
+    .pt2 {
+      display: flex;
+      gap: 0;
+    }
+
+    .pt2 img {
+      width: 10vh;
+      margin: 0px;
+      flex: 1;
+      height: 9vh
+    }
+
+    .text1 {
+      position: absolute;
+      top: 13vh;
+      left: 1vh;
+      color: rgb(8, 96, 179);
+
+    }
+
+    .text2 {
+      position: absolute;
+      top: 25vh;
+      left: 1vh;
+      color: rgb(163, 159, 159);
+    }
+
+    .text3 {
+      position: absolute;
+      top: 32vh;
+      left: 1vh;
+      color: rgb(11, 10, 10);
+      font-size: 3vh;
+    }
+
+    .more {
+      border-color: rgba(31, 195, 241, 0.96);
+      border-radius: 2vh;
+      color: black;
+      margin-top: 5vh;
+      margin-left: 55vh;
+      width: 18vh;
+      height: 5vh;
+    }
+
+    .more:hover {
+      background-color: skyblue;
+      color: white;
+      border: none;
+    }
+
+    .view {
+      border-color: rgba(31, 195, 241, 0.96);
+      border-radius: 2vh;
+      color: black;
+      margin-top: 5vh;
+      margin-left: 150vh;
+      width: 18vh;
+      height: 5vh;
+    }
+
+    .view:hover {
+      background-color: skyblue;
+      color: white;
+      border: none;
+      display: flex;
+    }
+
+    .blue2 {
+      background-color: rgb(10, 98, 212);
+      height: 70vh;
+      position: relative;
+      justify-content: center;
+      margin-top: 5VH;
+    }
+
+    .div1 {
+      position: absolute;
+      top: 5vh;
+      left: 30vh;
+      text-align: center;
+      background-color: rgba(3, 97, 184, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .icon1 {
+      color: rgb(12, 123, 228);
+      position: absolute;
+      left: 6vh;
+      top: -10vh;
+      background-color: white;
+      width: 8vh;
+      height: 8vh;
+      border-radius: 50%;
+      font-size: 5vh;
+    }
+
+    .div2 {
+      position: absolute;
+      top: 36vh;
+      left: 30vh;
+      text-align: center;
+      background-color: rgba(3, 97, 184, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .div3 {
+      position: absolute;
+      top: 5vh;
+      left: 90vh;
+      text-align: center;
+      background-color: rgba(3, 97, 184, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .div4 {
+      position: absolute;
+      top: 36vh;
+      left: 90vh;
+      text-align: center;
+      background-color: rgba(3, 97, 184, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .div5 {
+      position: absolute;
+      top: 5vh;
+      left: 150vh;
+      text-align: center;
+      background-color: rgba(3, 97, 184, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .div6 {
+      position: absolute;
+      top: 36vh;
+      left: 150vh;
+      text-align: center;
+      background-color: rgba(3, 97, 184, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .vd h {
+      color: rgba(3, 58, 104, 0.863);
+      position: absolute;
+      left: 110vh;
+      top: 2vh;
+      font-size: 5vh;
+
+    }
+
+    .vd {
+      height: 90vh;
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .video1 video {
+      width: 70vh;
+      height: 60vh;
+      position: absolute;
+      top: 7vh;
+      left: 25vh;
+    }
+
+    .video2 video {
+      width: 70vh;
+      height: 60vh;
+      margin-right: 25vh;
+      margin-top: 7vh;
+
+
+
+    }
+
+    .butt {
+      position: relative;
+      text-align: center;
+      margin-top: -3vh;
+    }
+
+    .butt button {
+      margin-top: -5vh;
+      border-color: rgb(14, 79, 201);
+      border-radius: 2vh;
+
+    }
+
+    .butt button:hover {
+      background-color: aqua;
+      border: none;
+      color: white;
+    }
+
+    .vback {
+      text-align: center;
+      margin-top: 8vh;
+      position: relative;
+      width: 100%;
+      height: 50vh;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+
+    }
+
+    .b {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      /* Ensures video fills the area without distortion */
+      z-index: -1;
+
+    }
+
+    .vback button {
+      background-color: white;
+      color: black;
+      margin-top: 2vh;
+      border-radius: 2vh;
+      border: none;
+      height: 5vh;
+    }
+
+    .vback h1 {
+      color: rgba(24, 114, 233, 0.836)
+    }
+
+    .vback button:hover {
+      background-color: black;
+      border-color: rgb(67, 67, 175);
+      color: white;
+    }
+
+    .content {
+      z-index: 1;
+      text-align: center;
+    }
+
+    .house {
+      display: flex;
+      position: relative;
+      margin-top: 5vh;
+      height: 50vh;
+      background-image: url('1.jpg');
+      background-size: cover;
+      background-position: center;
+
+      background-repeat: no-repeat;
+    }
+
+    .div10 {
+      position: absolute;
+      top: 5vh;
+      left: 85vh;
+      text-align: center;
+      background-color: rgba(244, 244, 245, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .div11 {
+      position: absolute;
+      top: 5vh;
+      left: 140vh;
+      text-align: center;
+      background-color: rgba(244, 244, 245, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .div12 {
+      position: absolute;
+      top: 5vh;
+      left: 30vh;
+      text-align: center;
+      background-color: rgba(244, 244, 245, 0.863);
+      height: 30vh;
+      width: 50vh;
+      align-content: center;
+      border-radius: 2vh;
+      font-size: 4vh;
+      color: white;
+    }
+
+    .map {
+      margin-top: 7vh;
+      z-index: 9999;
+    }
+
+    
+    .footer5{
+      display: flex;
+      position: relative;
+      height: 60vh;
+      justify-content: space-evenly;
+      align-content: center;
+
+    }
+
+    .footer8 img {
+      width: 10vh;
+      position: absolute;
+      left: 11vh;
+      top: 2vh;
+    }
+
+    .footer8 {
+      width: 50vh;
+      margin-top: 8vh;
+
+    }
+
+    .footer8 p {
+      margin-top: 17vh;
+      margin-left: 3vh;
+      color: rgb(99, 89, 89);
+    }
+
+    .footer8 h {
+      margin-left: 3vh;
+      position: absolute;
+      top: 14vh;
+      color: rgb(14, 13, 13);
+    }
+
+    .footer6 {
+      text-align: center;
+      background-color: black;
+      height: 10vh;
+      color: white;
+      align-content: center;
+      font-size: 13px;
+    }
+
+    .footer2,
+    .footer3,
+    .footer4,
+    .footer8 {
+      margin-top: 3vh;
+      width: 20%;
+      text-align: justify;
+      line-height: 1.5;
+
+
+    }
+
+    .footer2 h1,
+    .footer3 h1,
+    .footer4 h1 {
+      font-size: large;
+      position: relative;
+      margin-bottom: 40px;
+      color: rgb(12, 104, 243);
+
+    }
+
+    .footer2 h1::before,
+    .footer3 h1::before,
+    .footer4 h1::before {
+      content: '';
+      width: 15%;
+      height: 1px;
+      background: black;
+      position: absolute;
+      top: 30px;
+      left: 0;
+    }
+
+    .footer2 h1::after,
+    .footer3 h1::after,
+    .footer4 h1::after {
+      content: '';
+      width: 30%;
+      height: 1px;
+      background: black;
+      position: absolute;
+      top: 35px;
+      left: 0;
+    }
+    .link1,.link2,.link3,.link3,.link4,.link5,.link6{
+      text-decoration: none;
+      border: 2px solid rgb(10, 119, 243);
+      border-radius: 1vh;
+      padding: 5px 5px;
+      color: rgb(70, 65, 65);
+      margin-top: 20vh;
+    
+    }
+    .footer4 h1{
+      margin-right: 2vh;
+  
+  
+    }
+    .social i{
+      color: rgb(80, 76, 76);
+      font-size: 4vh;
+    }
+    
+    
+  </style>
+</head>
+
+<body>
+  <div class="main">
+    <div class="main_nav">
+      <div class="nav1">
+
+        <a href=""><i class="fas fa-university" style="color: rgba(143, 138, 138, 0.925);"></i> Admission</a>
+        <a href=""><i class="fas fa-clock" style="color: rgba(143, 138, 138, 0.925);"></i> Timetable</a>
+        <a href=""><i class="fas fa-user-tag" style="color: rgba(143, 138, 138, 0.925);"></i> Students</a>
+        <a href=""><i class="fas fa-users" style="color: rgba(143, 138, 138, 0.925);"></i> Fuculty & Staff</a>
+        <a href="" id="bnone"><i class="fas fa-user-graduate" style="color: rgba(143, 138, 138, 0.925);"></i> Alumni</a>
+      </div>
+      <div class="nav2">
+        <a href=""><i class="fas fa-heart" style="color: rgba(143, 138, 138, 0.925);"></i> Counsiling unit</a>
+        <a href=""><i class="fas fa-book" style="color: rgba(143, 138, 138, 0.925);"></i> Library</a>
+        <a href=""><i class="fas fa-university" style="color: rgba(143, 138, 138, 0.925);"></i> Museum</a>
+        <a href=""><i class="fas fa-stethoscope" style="color: rgba(143, 138, 138, 0.925);"></i> Health Services</a>
+        <a href=""><i class="fas fa-desktop" style="color: rgba(143, 138, 138, 0.925);"></i> e-Services</a>
+      </div>
+    </div>
+    <div class="photo">
+      <img src="2.png" alt="">
+      <div class="heads">
+        <h1 style="font-family: 'Times New Roman', Times, serif; font-size: 2vh;">THE UNITED REPUBLIC OF TANZANIA</h1>
+        <br>
+        <h2 style="color: rgb(8, 104, 230); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">UNIVERSITY OF
+          DAR ES SALAAM</h2>
+      </div>
+      <img src="3.png" alt="" style="padding-right: 35vh; padding-top: 5vh; height: 10vh;">
+    </div>
+    <div class="nav3">
+      <a href="">Home</a>
+      <a href="" id="adm">Admission <i class="fa-solid fa-chevron-down"></i></a>
+      <a href="" id="ex">Explore us <i class="fa-solid fa-chevron-down"></i></a>
+      <a href="" id="ac">Academic Discipline <i class="fa-solid fa-chevron-down"></i></a>
+      <a href="" id="off">Offices & Directorates <i class="fa-solid fa-chevron-down"></i></a>
+      <a href="" id="re">Research & Innovation <i class="fa-solid fa-chevron-down"></i></a>
+      <a href="" id="pro">Projects <i class="fa-solid fa-chevron-down"></i></a>
+
+    </div>
+    <div class="main_d">
+      <div class="dropdown1" id="drop1">
+        <a href="">undergraduate</a><br>
+        <br>
+        <hr style="color: rgb(95, 89, 89);">
+        <a href="">postgraduate</a><br>
+        <br>
+        <hr>
+        <a href="">shourt course</a>
+      </div>
+      <div class="dropdown2" id="drop2">
+        <a href="">Massage from vc</a><br>
+        <br>
+        <hr style="color: rgb(95, 89, 89);">
+        <a href="">Mission,vision & core values</a><br>
+        <br>
+        <hr>
+        <a href="">Leadership & Management</a><br>
+        <br>
+        <hr>
+        <a href="">Policies & Guidlines</a><br>
+        <br>
+        <hr>
+        <a href="">International & appointment</a><br>
+        <br>
+        <hr>
+        <a href="">Awards & Achievement</a><br>
+        <br><a href="">Leadership & Management</a><br>
+        <br>
+        <hr>
+        <a href="">Sports,clubs & societies</a><br>
+        <br>
+        <hr>
+        <a href="">History</a><br>
+        <br>
+
+      </div>
+      <div class="dropdown3" id="drop3">
+        <a href="" id="art">Arts & Humanities <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+        <hr style="color: rgb(95, 89, 89);">
+        <a href="" id="edu">Education <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+        <hr>
+        <a href="" id="buss">Bussiness & Economics <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+        <hr>
+        <a href="" id="cli">Clinical & Health <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+        <hr>
+        <a href="" id="eng">Engeering & Ict <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+        <hr>
+        <a href="" id="law">Laws <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+        <a href="" id="soc">Social science & phsycology <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+        <hr>
+        <a href="" id="life">Life science <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+        <hr>
+        <a href="" id="phy">Physical science <i class="fa-solid fa-chevron-down"></i></a><br>
+        <br>
+
+      </div>
+      <div class="dropdown3_1" id="dropdown3_1">
+        <a href="">College of humanities</a><br>
+        <br>
+        <hr>
+        <a href="">Confucius insitute</a><br>
+        <br>
+        <hr>
+        <a href="">Insitute of kiswahili insitute</a><br>
+        <br>
+
+      </div>
+      <div class="dropdown3_2" id="dropdown3_2">
+        <a href="">Dar es salaam university</a><br>
+        <br>
+        <hr>
+        <a href="">Colloge of Education</a><br>
+        <br>
+        <hr>
+        <a href="">School of Education</a><br>
+        <br>
+
+      </div>
+      <div class="dropdown3_3" id="dropdown3_3">
+        <a href="">Universty of Dar es salaam</a><br>
+        <br>
+        <hr>
+        <a href="">Bussiness school</a><br>
+        <br>
+        <hr>
+        <a href="">School of Economics</a><br>
+        <br>
+
+      </div>
+      <div class="dropdown3_4" id="dropdown3_4">
+        <a href="">Mbeya college of health and Allied science</a>
+      </div>
+      <div class="dropdown3_5" id="dropdown3_5">
+        <a href="">College of Engeering and Technology</a><br>
+        <br>
+        <hr>
+        <a href="">College of information and Technology</a><br>
+      </div>
+      <div class="dropdown3_6" id="dropdown3_6">
+        <a href="">Universty of dar es salaam school of law</a>
+      </div>
+      <div class="dropdown3_7" id="dropdown3_7">
+        <a href="">college of social science</a><br>
+        <br>
+        <hr>
+        <a href="">insutute of gender studies</a><br>
+        <br>
+        <hr>
+        <a href="">School of education</a><br>
+        <br>
+
+      </div>
+      <div class="dropdown3_7" id="dropdown3_7">
+        <a href="">college of social science</a><br>
+        <br>
+        <hr>
+        <a href="">insutute of gender studies</a><br>
+        <br>
+        <hr>
+        <a href="">School of education</a><br>
+        <br>
+
+      </div>
+      <div class="dropdown3_8" id="dropdown3_8">
+        <a href="">School of aquatic science and fisheries Technology</a><br>
+
+      </div>
+    </div>
+    <div class="dropdown3_9" id="dropdown3_9">
+      <a href="">School of aquatic science and fisheries Technology</a><br>
+
+    </div>
+    <div class="dropdown4" id="dropdown4">
+      <a href="">Vice_chancellor</a><br>
+      <br>
+      <hr>
+      <a href="">DVC-Academics</a><br>
+      <br>
+      <hr>
+      <a href="">DVC-PFA</a><br>
+      <br>
+      <HR>
+      <a href="">DVC-Reseach</a>
+    </div>
+    <div class="dropdown5" id="dropdown5">
+      <a href="">Over view</a><br>
+      <br>
+      <hr>
+      <a href="">Journals</a><br>
+      <br>
+      <hr>
+      <a href="">Research centres</a><br>
+      <br>
+      <HR>
+      <a href="">Industrial linkages</a><br>
+      <br>
+      <hr>
+      <a href="">IReaserch at UDMS</a><br>
+
+    </div>
+    <div class="dropdown6" id="dropdown6">
+      <a href="">HEET</a>
+    </div>
+    <div class="hero">
+      <img src="11.jpg" alt="">
+      <img src="13.jpg" alt="">
+      <img src="30.jpg" alt="">
+    </div>
+    <div class="admission">
+      <h1 style="font-size: 3vh;">DISCOVER YOUR FUTURE AT UDSM - APPLY NOW!</h1><br>
+      <p>Your journey to success starts here! Click here now to begin your UDSM admission adventure and embrace a future
+        of infinite possibilities.<br> Join our thriving community and unleash your potential!</p>
+    </div>
+    <div class="white">
+      <div class="message">
+        <a href=""><i class="fa-regular fa-comments"></i></a>
+      </div><br>
+
+      <div class="line"></div>
+      <div class="line2"></div>
+      <div class="pho">
+        <img src="pr.jpg" alt="">
+        <div class="text">
+          <h>Professor William-Andey Lazaro Anangisye</h><br>
+          <br>
+          <p1>
+            I am delighted to invite students, researchers, academicians and other interested stakeholders to the
+            University of Dar es Salaam and its various campuses. We have more than 35,000 students of whom 5,000 are
+            postgraduates and 300 are international. Our research programmes range across all disciplines, be it
+            agriculture, education, humanities, engineering, health, sociology, economics or law. The University is
+            keeping very close to a wide range of interests within Tanzania and internationally to ensure the relevance
+            of our academic programmes and the continued excellence in teaching, research and public service.<br>
+          </p1><br>
+          <p2>
+            The University of Dar es Salaam is a unique community of students and staff dedicated to bringing out the
+            best in all its members. Our aim is to provide the best possible environment for teaching, learning,
+            research, and public services, and our track record of success is well known in East Africa, Africa, and the
+            rest of the world.
+          </p2><br>
+          <button class="button">Read more</button>
+        </div>
+      </div>
+      <h class="find">Find Your Program Here!</h>
+      <div class="line1"></div>
+      <div class="line3"></div><br>
+      <br>
+      <br>
+      <div class="footer1">
+        <p>
+          Embark on an academic journey at UDSM for your perfect programme. With diverse disciplines and cutting-edge
+          courses, our world-class education caters to your interests. Discover<br> endless possibilities in business,
+          sciences, humanities, or technology. Shape your career at UDSM – take the first step towards your dreams
+          today!</p>
+        <form>
+          <input value="....find your programme" id="" name="" style="width: 180vh; height: 7vh; border: none;"><br>
+          <input value="submit" name="submit"
+            style="width: 15vh; background-color: rgb(13, 99, 228); border: none; border-radius: 2vh; color: white; padding: 5px 5px;">
+        </form>
+      </div>
+      <div class="hi">
+        <h>Announcements</h>
+      </div>
+      <div class="ann">
+        <a href="">Call for Erasmus+Application for postgraduate student</a>
+        <a href="">call for applications-3D phhd<br> scholarship on climate change</a>
+        <a href="">Call for interns Re-advertised</a>
+      </div>
+      <div class="b2">
+        <button>READ MORE</button>
+      </div>
+      <br>
+      <div class="blue">
+        <div class="heads3">
+          <h4>Recent event</h4>
+          <h5>Latest News</h5>
+        </div>
+        <div class="white1">
+          <div class="date">
+            <h>18th</h1>
+              <h>Nov</h1><br>
+                <p1 style="color: rgb(56, 115, 244);">2025 Graduation Dates</p1><br><br>
+                <p1>START TIME:
+
+                  2025-11-18
+                </p1><i class="fa-solid fa-clock"></i><br><br>
+                <p1>END TIME:
+
+                  2025-12-01
+                </p1><i class="fa-solid fa-map-pin"></i><br>
+          </div>
+
+        </div>
+        <div class="white2">
+          <div class="date">
+            <h>20th</h1>
+              <h>Nov</h1><br>
+                <p1 style="color: rgb(6, 123, 240);">55th Graduation cerimony for cluster |||</p1><br><br>
+                <p1>START TIME:
+
+                  2025-11-20
+
+                  9:00 AM
+                </p1><i class="fa-solid fa-clock"></i><br><br>
+                <p1>END TIME:
+
+                  2025-11-20
+
+                  Mlimani
+                </p1><i class="fa-solid fa-map-pin"></i><br>
+          </div>
+        </div>
+        <div class="white3">
+          <div class="date">
+            <h>26th</h1>
+              <h>Nov</h1><br>
+                <p1 style="color: rgb(10, 114, 240);">17th Graduation Ceremony</p1><br><br>
+                <p1>START TIME:
+
+                  2025-11-26
+
+                  9:00 AM
+                </p1><i class="fa-solid fa-clock"></i><br><br>
+                <p1>END TIME:
+
+                  2025-11-26
+
+
+                </p1><i class="fa-solid fa-map-pin"></i><br>
+          </div>
+        </div>
+        <div class="white4">
+          <div class="date">
+            <h>29th</h1>
+              <h>Nov</h1><br>
+                <p1 style="color: rgb(7, 139, 246);">2025 Graduation Dates</p1><br><br>
+                <p1>START TIME:
+
+                  2025-11-18
+                </p1><i class="fa-solid fa-clock"></i><br><br>
+                <p1>END TIME:
+
+                  2025-12-01
+                </p1><i class="fa-solid fa-map-pin"></i><br>
+          </div>
+        </div>
+        <button class="more">Lead more</button>
+        <div class="long1">
+          <div class="pt">
+            <img src="50.jpeg" alt="">
+            <img src="60.jpeg" alt="">
+            <img src="70.jpeg" alt="">
+            <img src="80.jpeg" alt="">
+          </div>
+          <p class="pr">From Research to Resilience: How<br> PACSMAC Project is <br>Helping Tanzania’s Coffee<br>
+            Farmers Adapt</p>
+          <p class="pr2"> / 6 February 2026 /</p>
+          <p class="pr3">By deliberately linking scientific research with community experience and policy engagement,
+            the University of Dar es Salaam (UDSM) is demonstrating how academic knowledge can move beyond journals and
+            classrooms to deliver practical solutions for communities facing climate and economic uncertainty.</p>
+        </div>
+        <div class="long2">
+          <div class="pt2">
+            <img src="90.jpeg" alt="">
+            <img src="100.jpeg" alt="">
+            <img src="110.jpeg" alt="">
+            <img src="120.jpeg" alt="">
+          </div>
+          <p class="text1">BoT–UDSM Pact Positions Universities at the Heart of AI-Driven Financial Sector
+            Transformation</p>
+          <p class="text2"> / 6 February 2026 /</p>
+          <p class="text3"> Universities are increasingly asserting their role as engines of applied research and
+            innovation, following the signing of a strategic Memorandum of Understanding (MoU) between the Bank of
+            Tanzania (BoT) and leading academic institutions to advance Artificial Intelligence (AI) and data-driven
+            innovation in the financial sector.></p>
+        </div>
+        <button class="view">View more</button>
+      </div>
+      <div class="blue2">
+        <div class="div1">
+          <i class="fa-solid fa-users"></i>
+          <p>1382</p>
+          <p class="acad">Academic staff</p>
+        </div>
+        <div class="div2">
+          <i class="fa-solid fa-book-open"></i>
+          <p>1382</p>
+          <p>postgraduate Programmes</p>
+
+        </div>
+        <div class="div3">
+          <i class="fa-solid fa-graduation-cap"></i>
+          <p>5536</p>
+          <P>Postgraduate Student</P>
+
+        </div>
+        <div class="div4">
+          <i class="fas fa-brain"></i>
+          <p>1302</p>
+          <p>Administrative Staff</p>
+        </div>
+        <div class="div5">
+          <i class="fa-solid fa-book-open"></i>
+          <P>112</P>
+          <P>undergraduate programmes</P>
+        </div>
+        <div class="div6">
+          <i class="fa-solid fa-users"></i>
+          <p>39619</p>
+          <p>undergraduate students</p>
+        </div>
+
+      </div>
+      <div class="vd">
+        <h>Videos</h>
+        <div class="video1">
+          <video src="v.mp4" controls>
+            <h>Junsi UDSM IIIVYOtawala udahamini wa masomo wa madani ulio na ushindani mkubwa Zaidi Tanzania</h>
+        </div>
+
+        <div class="video2">
+          <video src="v2.mp4" controls>
+        </div>
+
+      </div>
+      <div class="butt">
+        <button>Lead more</button>
+      </div>
+      <div class="vback">
+        <video autoplay muted loop playsinline class="b">
+          <source src="v2.mp4" type="video/mp4">
+        </video>
+
+
+        <div class="content">
+          <p style="color: white;">Welcome to the university of Dar sar salaam</p>
+          <h1>Join UDMS Alumni Network</h1>
+          <p style="color: white;">Welcome back to the University of Dar es Salaam (UDSM) Alumni Network, where your
+            journey as a catalyst for change continues. As an esteemed UDSM graduate, you possess the power to make a
+            lasting impact and inspire future generations.</p><br>
+          <button>join now</button>
+        </div>
+
+      </div>
+      <div class="house">
+        <div class="div10">
+          <i class="fa-solid fa-map-location-dot" style="font-size: 8vh; color: rgb(236, 117, 5);"></i><br>
+          <br>
+          <p style="font-size: 3vh; color: black;">OUR OFFICE</p>
+          <p style="font-size: 3vh; color: black;" class="acad">University of Dar es Salaam, P.O. Box 35091, Tanzania.
+          </p>
+        </div>
+        <div class="div11">
+          <i class="fa-solid fa-envelope-open-text" style="font-size: 8vh; color: rgb(236, 117, 5);"></i><br>
+          <br>
+          <p style="font-size: 3vh; color: black;">OUR EMAIL</p>
+          <p style="font-size: 3vh; color: black;">vc@udsm.ac.tz</p>
+        </div>
+        <div class="div12">
+          <i style="font-size: 8vh; color: rgb(236, 117, 5);" class="fa-solid fa-comment-sms"></i><br>
+          <br>
+          <p style="font-size: 3vh; color: black;">Our Phone</p>
+          <P style="font-size: 3vh; color: black;">(+255)22 2410 615</P>
+        </div>
+
+      </div>
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15848.4419985956!2d39.202611!3d-6.756417!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4f63558b7ab9%3A0x3d224c0e75c809ae!2sUniversity%20of%20Dar%20es%20Salaam%20(UDSM)!5e0!3m2!1sen!2stz!4v1700000000000!5m2!1sen!2stz"
+          width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+      <div class="footer5">
+        <div class="footer8">
+          <img src="logo.png" alt="">
+          <h>University of Dar es Salaam</h>
+          <p>The University of Dar es Salaam is the oldest and biggest public university in Tanzania. It is situated on
+            the western side of the city of Dar es Salaam, occupying 1,625 acres on the observation hill, 13 kilometres
+            from the city centre. It was established on 25th October, 1961.</p>
+        </div>
+        <div class="footer2">
+          <h1>Contact Info</h1>
+          <div class="linef1"></div>
+          <div class="linef2"></div>
+          <p><i class="fa fa-phone"></i> Tel: (+255)22 2410 615</p>
+          <p> <i class="fa-solid fa-location-dot"></i> University of Dar es Salaam, P.O.Box</p>
+          <a href="">
+            <p><i style="color: black;" class="far fa-envelope"></i>     vc@udsm.ac.tz</p>
+            <br>
+           
+            <div class="social">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-x-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-youtube"></i>
+            </div>
+          </a>
+        </div>
+        <div class="footer3">
+          <h1>Our Quick Links</h1>
+          <div class="link">
+            <a class="link1" href="">webmail</a><br>
+            <br>
+            <a class="link2" href="">ARIS</a><br>
+            <br>
+            <a class="link3" href="">Almanac 2025-2026</a><br>
+             <br>
+            <a class="link4" href="">Prospectus 2025-2026 </a><br>
+             <br>
+            <a class="link5" href="">Financial Statement june-2024</a><br>
+             <br>
+            <a class="link6" href="">UDMS Facts and figures 2024</a>
+          </div>
+
+        </div>
+        <div class="footer4">
+          <h1>Other Links</h1>
+          <div class="linef1"></div>
+          <div class="linef2"></div>
+          <ul>
+            <li>The African Institute for Capacity Development (AICAD)</li>
+            <li>Higher Education Students' Loans Board</li>
+            <li>Tanzania Commission for Universities</li>
+
+          </ul>
+
+        </div>
+      </div>
+      <div class="footer6">
+        <h>© Copyright University of Dar es Salaam 2026. All Rights Reserved.</h>
+      </div>
+
+
+
+    </div>
+
+
+
+  </div>
+  <script>
+    let adm = document.getElementById('adm');
+    let drop1 = document.getElementById('drop1');
+    adm.addEventListener('mouseenter', () => {
+      drop1.style.display = 'block';
+    });
+    drop1.addEventListener('mouseenter', () => {
+      drop1.style.display = 'block';
+    });
+    adm.addEventListener('mouseleave', () => {
+      drop1.style.display = 'none';
+    });
+    drop1.addEventListener('mouseleave', () => {
+      drop1.style.display = 'none';
+    });
+    let ex = document.getElementById('ex');
+    let drop2 = document.getElementById('drop2');
+    ex.addEventListener('mouseenter', () => {
+      drop2.style.display = 'block';
+    });
+    drop2.addEventListener('mouseenter', () => {
+      drop2.style.display = 'block';
+    });
+    ex.addEventListener('mouseleave', () => {
+      drop2.style.display = 'none';
+    });
+    drop2.addEventListener('mouseleave', () => {
+      drop2.style.display = 'none';
+    });
+    let ac = document.getElementById('ac');
+    let drop3 = document.getElementById('drop3');
+    ac.addEventListener('mouseenter', () => {
+      drop3.style.display = 'block';
+    });
+    drop3.addEventListener('mouseenter', () => {
+      drop3.style.display = 'block';
+    });
+    ac.addEventListener('mouseleave', () => {
+      drop3.style.display = 'none';
+    });
+    drop3.addEventListener('mouseleave', () => {
+      drop3.style.display = 'none';
+    });
+    let art = document.getElementById('art');
+    let dropdown3_1 = document.getElementById('dropdown3_1');
+    art.addEventListener('mouseenter', () => {
+      dropdown3_1.style.display = 'block';
+    });
+    dropdown3_1.addEventListener('mouseenter', () => {
+      dropdown3_1.style.display = 'block';
+    });
+    art.addEventListener('mouseleave', () => {
+      dropdown3_1.style.display = 'none';
+    });
+    dropdown3_1.addEventListener('mouseleave', () => {
+      dropdown3_1.style.display = 'none';
+    });
+    let edu = document.getElementById('edu');
+    let dropdown3_2 = document.getElementById('dropdown3_2');
+    edu.addEventListener('mouseenter', () => {
+      dropdown3_2.style.display = 'block';
+    });
+    dropdown3_2.addEventListener('mouseenter', () => {
+      dropdown3_2.style.display = 'block';
+    });
+    edu.addEventListener('mouseleave', () => {
+      dropdown3_2.style.display = 'none';
+    });
+    dropdown3_2.addEventListener('mouseleave', () => {
+      dropdown3_2.style.display = 'none';
+    });
+    let buss = document.getElementById('buss');
+    let dropdown3_3 = document.getElementById('dropdown3_3');
+    buss.addEventListener('mouseenter', () => {
+      dropdown3_3.style.display = 'block';
+    });
+    dropdown3_3.addEventListener('mouseenter', () => {
+      dropdown3_3.style.display = 'block';
+    });
+    buss.addEventListener('mouseleave', () => {
+      dropdown3_3.style.display = 'none';
+    });
+    dropdown3_3.addEventListener('mouseleave', () => {
+      dropdown3_3.style.display = 'none';
+    });
+    let cli = document.getElementById('cli');
+    let dropdown3_4 = document.getElementById('dropdown3_4');
+    cli.addEventListener('mouseenter', () => {
+      dropdown3_4.style.display = 'block';
+    });
+    dropdown3_4.addEventListener('mouseenter', () => {
+      dropdown3_4.style.display = 'block';
+    });
+    cli.addEventListener('mouseleave', () => {
+      dropdown3_4.style.display = 'none';
+    });
+    dropdown3_4.addEventListener('mouseleave', () => {
+      dropdown3_4.style.display = 'none';
+    });
+    let eng = document.getElementById('eng');
+    let dropdown3_5 = document.getElementById('dropdown3_5');
+    eng.addEventListener('mouseenter', () => {
+      dropdown3_5.style.display = 'block';
+    });
+    dropdown3_5.addEventListener('mouseenter', () => {
+      dropdown3_5.style.display = 'block';
+    });
+    eng.addEventListener('mouseleave', () => {
+      dropdown3_5.style.display = 'none';
+    });
+    dropdown3_5.addEventListener('mouseleave', () => {
+      dropdown3_5.style.display = 'none';
+    });
+    let law = document.getElementById('law');
+    let dropdown3_6 = document.getElementById('dropdown3_6');
+    law.addEventListener('mouseenter', () => {
+      dropdown3_6.style.display = 'block';
+    });
+    dropdown3_6.addEventListener('mouseenter', () => {
+      dropdown3_6.style.display = 'block';
+    });
+    law.addEventListener('mouseleave', () => {
+      dropdown3_6.style.display = 'none';
+    });
+    dropdown3_6.addEventListener('mouseleave', () => {
+      dropdown3_6.style.display = 'none';
+    });
+    let soc = document.getElementById('soc');
+    let dropdown3_7 = document.getElementById('dropdown3_7');
+    soc.addEventListener('mouseenter', () => {
+      dropdown3_7.style.display = 'block';
+    });
+    dropdown3_7.addEventListener('mouseenter', () => {
+      dropdown3_7.style.display = 'block';
+    });
+    soc.addEventListener('mouseleave', () => {
+      dropdown3_7.style.display = 'none';
+    });
+    dropdown3_7.addEventListener('mouseleave', () => {
+      dropdown3_7.style.display = 'none';
+    });
+    let life = document.getElementById('life');
+    let dropdown3_8 = document.getElementById('dropdown3_8');
+    life.addEventListener('mouseenter', () => {
+      dropdown3_8.style.display = 'block';
+    });
+    dropdown3_8.addEventListener('mouseenter', () => {
+      dropdown3_8.style.display = 'block';
+    });
+    life.addEventListener('mouseleave', () => {
+      dropdown3_8.style.display = 'none';
+    });
+    dropdown3_8.addEventListener('mouseleave', () => {
+      dropdown3_8.style.display = 'none';
+    });
+    let phy = document.getElementById('phy');
+    let dropdown3_9 = document.getElementById('dropdown3_9');
+    phy.addEventListener('mouseenter', () => {
+      dropdown3_9.style.display = 'block';
+    });
+    dropdown3_9.addEventListener('mouseenter', () => {
+      dropdown3_9.style.display = 'block';
+    });
+    phy.addEventListener('mouseleave', () => {
+      dropdown3_9.style.display = 'none';
+    });
+    dropdown3_9.addEventListener('mouseleave', () => {
+      dropdown3_9.style.display = 'none';
+    });
+    let off = document.getElementById('off');
+    let dropdown4 = document.getElementById('dropdown4');
+    off.addEventListener('mouseenter', () => {
+      dropdown4.style.display = 'block';
+    });
+    dropdown4.addEventListener('mouseenter', () => {
+      dropdown4.style.display = 'block';
+    });
+    off.addEventListener('mouseleave', () => {
+      dropdown4.style.display = 'none';
+    });
+    dropdown4.addEventListener('mouseleave', () => {
+      dropdown4.style.display = 'none';
+    });
+    let re = document.getElementById('re');
+    let dropdown5 = document.getElementById('dropdown5');
+    re.addEventListener('mouseenter', () => {
+      dropdown5.style.display = 'block';
+    });
+    dropdown5.addEventListener('mouseenter', () => {
+      dropdown5.style.display = 'block';
+    });
+    re.addEventListener('mouseleave', () => {
+      dropdown5.style.display = 'none';
+    });
+    dropdown5.addEventListener('mouseleave', () => {
+      dropdown5.style.display = 'none';
+    });
+    let pro = document.getElementById('pro');
+    let dropdown6 = document.getElementById('dropdown6');
+    pro.addEventListener('mouseenter', () => {
+      dropdown6.style.display = 'block';
+    });
+    dropdown6.addEventListener('mouseenter', () => {
+      dropdown6.style.display = 'block';
+    });
+    pro.addEventListener('mouseleave', () => {
+      dropdown6.style.display = 'none';
+    });
+    dropdown6.addEventListener('mouseleave', () => {
+      dropdown6.style.display = 'none';
+    });
+
+  </script>
+</body>
+
+</html>
